@@ -127,12 +127,12 @@
 .download-button{
 background: "green";
  font-weight: 800;
- border-type:solid
+ border-type:solid;
 }
 .download-button:hover{
 background: rgb(100,255,30);
  font-weight: 1200;
- border-type:solid
+ border-type:solid;
 }
         .intro {
 
