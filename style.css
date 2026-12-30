@@ -125,14 +125,17 @@
 
         }
 .download-button{
-background: "green";
+       
+background: rgb(0,255,30);
  font-weight: 800;
  border-type:solid;
+ border-color:rgb(20,123,5);
 }
 .download-button:hover{
 background: rgb(100,255,30);
  font-weight: 1200;
  border-type:solid;
+border-color:rgb(20,123,5);
 }
         .intro {
 
